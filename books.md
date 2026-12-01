@@ -38,18 +38,6 @@ title: Books
       </p>
     </div>
   </article>
-  
-  <article class="book-card">
-    <img class="book-cover" src="/assets/books/StartTesting.png" width="300px" alt="Start Testing Cover">
-    <div>
-      <h2>Start Testing: How to Write Your First Unit Tests</h2>
-      <p>Afraid of breaking your code every time you make a change? Write unit tests. And this is the beginner-friendly guide to start.</p>
-      <p>
-        <a href="https://imcsarag.gumroad.com/l/unittesting101/?utm_source=blog&utm_medium=post&utm_campaign=books" target="_blank">Gumroad</a> ·
-        <a href="https://www.amazon.com/dp/B0GHLTSFYM" target="_blank">Amazon</a>
-      </p>
-    </div>
-  </article>
 
   <article class="book-card">
     <img class="book-cover" src="/assets/books/10SimpleIdeas.png" width="300px" alt="10 Surprisingly Simple Ideas That Changed My Life Cover">
