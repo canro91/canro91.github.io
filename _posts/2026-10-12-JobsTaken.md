@@ -19,4 +19,4 @@ If we're only redirecting anything to a LLM, agent, chat, or whatever, anyone ca
 We'll be replaced anytime soon.\
 We have to be better.
 
-_To adopt AI-assisted coding without losing your skills, follow [the C.R.U.D. framework]({% post_url 2026-10-07-CROD %})._
+_To help you adopt AI without losing your skills, check out **[Street-Smart Coding in the Age of AI](https://imcsarag.gumroad.com/l/streetsmartcodingintheageofai/?utm_source=blog&utm_medium=post&utm_campaign=ai-is-indeed-going-take-our-coding-jobs)**. A guide to remain a capable thinker and coder while AI changes the industry._

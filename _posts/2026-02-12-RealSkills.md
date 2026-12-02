@@ -30,4 +30,4 @@ Reviewing what AI spits out puts you ahead of like 99% of coders who trust AI wi
 
 AI is like a semi-autonomous car. It always needs hands on the wheel. Build skills. Then leverage AI. In that order—Keep your hands on the wheel all the time.
 
-To help you build hype-proof skills, I wrote [Street-Smart Coding](https://imcsarag.gumroad.com/l/streetsmartcoding/?utm_source=blog&utm_medium=post&utm_campaign=why-coding-skills-still-matter). Because syntax alone won't make you stand out.
+_To help you adopt AI without losing your skills, check out **[Street-Smart Coding in the Age of AI](https://imcsarag.gumroad.com/l/streetsmartcodingintheageofai/?utm_source=blog&utm_medium=post&utm_campaign=why-coding-skills-still-matter)**. A guide to remain a capable thinker and coder while AI changes the industry._
