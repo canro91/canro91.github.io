@@ -6,7 +6,7 @@ tags: mondaylinks
 
 Hey there. Before today's links, a quick update:
 
-[Street-Smart Coding in the Age of AI](https://imcsarag.gumroad.com/l/streetsmartcodingintheageofai/?utm_source=blog&utm_medium=post&utm_campaign=friday-links-tech-isnt-fun-thinking-types-hacker-laws-top) is finally here. If you preordered it, you should have already received an email to download your copy. If you haven't picked it up yet, grab your copy [here](https://imcsarag.gumroad.com/l/streetsmartcodingintheageofai/?utm_source=blog&utm_medium=post&utm_campaign=friday-links-tech-isnt-fun-thinking-types-hacker-laws-here).
+_[Street-Smart Coding in the Age of AI](https://imcsarag.gumroad.com/l/streetsmartcodingintheageofai/?utm_source=blog&utm_medium=post&utm_campaign=friday-links-tech-isnt-fun-thinking-types-hacker-laws-top)_ is finally here. If you preordered it, you should have already received an email to download your copy. If you haven't picked it up yet, grab your copy [here](https://imcsarag.gumroad.com/l/streetsmartcodingintheageofai/?utm_source=blog&utm_medium=post&utm_campaign=friday-links-tech-isnt-fun-thinking-types-hacker-laws-here).
 
 ***
 
