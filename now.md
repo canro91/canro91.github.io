@@ -3,7 +3,7 @@ layout: page
 title: "Now"
 ---
 
-As of July 2026, here's what I'm up to these days:
+As of December 2026, here's what I'm up to these days:
 
 ## #1. Healthy lifestyle
 
@@ -21,17 +21,17 @@ To fill my days, I challenged myself to [post daily]({% post_url 2024-12-26-Writ
 I changed [my blogging rules]({% post_url 2024-11-13-BlogMore %}) and started to write about [anything interesting](/tags/misc).
 
 I'm keeping the daily rhythm.
-Last March, I hit [the 500 daily post milestone]({% post_url 2026-03-16-500DailyPosts %}).
+Last November, I hit [the 700 daily post milestone]({% post_url 2026-10-03-700DailyPosts %}).
 
 
-## #3. Coding trilogy
+## #3. Coding series
 
 After many years, I have [a love-hate relationship with coding]({% post_url 2026-04-29-Coding %}).
-I don't want to do it for a living anymore.
+I don't want to do it for a living anymore. Dunno!
 
-But before I retire, I want to leave 10+ years of lessons in a trilogy.
+But before I retire, I want to leave 10+ years of lessons in a book series.
 That would be my _magnum opus._
-The first two books, [Street-Smart Coding Manifesto]({% post_url 2026-07-28-StreetSmartCodingManifesto %}) and [Street-Smart Coding]({% post_url 2025-10-28-StreetSmartCoding %}), are already out.
+The first three books, [Street-Smart Coding Manifesto]({% post_url 2026-07-28-StreetSmartCodingManifesto %}), [Street-Smart Coding]({% post_url 2025-10-28-StreetSmartCoding %}), and [Street-Smart Codind in the Age of AI]({% post_url 2026-12-14-StreetSmartCodingInTheAgeOfAI %}), are already out.
 
 ## #4. Less screen time
 
