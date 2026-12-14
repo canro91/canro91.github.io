@@ -30,7 +30,7 @@ Inside you'll find:
 
 ... and 5 more lessons to help you stay a capable coder and thinker as AI  keeps changing our job descriptions. It's the book I wish I had before I touched AI for coding.
 
-_[Grab your copy here](https://imcsarag.gumroad.com/l/streetsmartcodingintheageofai/?utm_source=blog&utm_medium=post&utm_campaign=im-launching-street-smart-coding-age-ai) and learn how to leverage AI without becoming dependent on it._
+_**[Grab your copy here](https://imcsarag.gumroad.com/l/streetsmartcodingintheageofai/?utm_source=blog&utm_medium=post&utm_campaign=im-launching-street-smart-coding-age-ai)** and learn how to leverage AI without becoming dependent on it._
 
 ***
 
