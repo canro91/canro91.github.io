@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'A Better Rephrame For The "AI Is Coming For Coders" Line'
+title: 'A Better Reframe For The "AI Is Coming For Coders" Line'
 tags: coding
 ---
 
